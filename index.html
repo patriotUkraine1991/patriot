@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Підписка та донат</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #1e1e1e; /* темно-сірий фон */
+            color: #fff; /* білий текст */
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            text-align: center;
+        }
+
+        .container {
+            padding: 40px;
+            max-width: 400px;
+            width: 90%;
+        }
+
+        h1 {
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+
+        a {
+            display: inline-block;
+            margin: 20px 0;
+            color: #fff;
+            background-color: #0088cc;
+            padding: 12px 25px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+
+        a:hover {
+            background-color: #006699;
+        }
+
+        img {
+            max-width: 100%;
+            border-radius: 12px;
+            margin-bottom: 20px;
+        }
+
+        .donate {
+            margin-top: 30px;
+        }
+
+        .donate-text {
+            font-size: 16px;
+            margin-bottom: 10px;
+            line-height: 1.4;
+        }
+
+        .card-number {
+            font-size: 18px;
+            margin: 10px 0;
+            font-weight: bold;
+        }
+
+        button {
+            padding: 12px 25px;
+            border: none;
+            background-color: #ff6b6b;
+            color: #fff;
+            border-radius: 12px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+
+        button:hover {
+            background-color: #e55a5a;
+        }
+
+        .small-text {
+            font-size: 14px;
+            color: #ccc;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Підписуйся на канал, щоб бути в курсі куди летить</h1>
+        <img src="https://i.ibb.co/Kz0c1j1F/channel.jpg" alt="Фото каналу">
+        <a href="https://t.me/+1KSU-FXs3QcwMDky" target="_blank">Перейти в канал</a>
+
+        <div class="donate">
+            <p class="donate-text">
+                ПІДТРИМАЙ МЕНЕ! Навіть невелика сума робить різницю — це паливо для нічних ефірів та оперативних сповіщень.
+            </p>
+            <div class="card-number" id="cardNumber">4441 1111 6155 4666</div>
+            <button onclick="copyCardNumber()">Скопіювати номер карти</button>
+            <div class="small-text">Дякуємо за підтримку!</div>
+        </div>
+    </div>
+
+    <script>
+        function copyCardNumber() {
+            const card = document.getElementById('cardNumber').innerText;
+            navigator.clipboard.writeText(card).then(() => {
+                alert('Номер карти скопійовано!');
+            });
+        }
+    </script>
+</body>
+</html>
